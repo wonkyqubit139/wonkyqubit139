@@ -1,4 +1,4 @@
-# Heya! Welcome to my profile, I'm Kabir Kashyap 👋
+# Heya! Greetings, I'm Kabir Kashyap 👋
 
 I'm a final-year Electrical Engineering student at IIT Delhi, with a minor in Quantum Technologies. From logic gates to parallel computing, I love learning how modern chips push the limits of speed. Currently down the rabbit hole of Digital VLSI, GPU hardware, and memory hierarchies. I spent the summer of 2026 as a Digital Design Intern at Texas Instruments.
 
