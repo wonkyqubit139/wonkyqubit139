@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:283272,100:6929C4&text=Hi%20there,%20I%27m%20Kabir&fontColor=FFFFFF&fontSize=48&fontAlignY=36&desc=VLSI%20%C2%B7%20Latency%20%C2%B7%20Quantum&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Hi there, I'm Kabir. VLSI, Latency, Quantum." />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=900&color=7C5CDB&center=true&vCenter=true&width=600&height=40&lines=Taking+Verilog+all+the+way+to+layout;Simulating+qubits+in+C%2B%2B;Electrical+Engineering+%40+IIT+Delhi" alt="Taking Verilog all the way to layout. Simulating qubits in C++. Electrical Engineering at IIT Delhi." />
+  <img src="header.svg" width="100%" alt="Kabir Kashyap. VLSI, Latency, Quantum." />
 </p>
 
 I'm a final-year Electrical Engineering student at IIT Delhi, with a minor in Quantum Technologies. From logic gates to parallel computing, I love learning how modern chips push the limits of speed. Currently down the rabbit hole of Digital VLSI, GPU hardware, and memory hierarchies. I spent the summer of 2026 as a Digital Design Intern at Texas Instruments.
@@ -88,5 +84,5 @@ I'm a final-year Electrical Engineering student at IIT Delhi, with a minor in Qu
 Feel free to look through my repositories and reach out about VLSI chip design, quantum computing or C++!
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:6929C4,100:283272" width="100%" alt="" />
+  <img src="footer.svg" width="100%" alt="" />
 </p>
