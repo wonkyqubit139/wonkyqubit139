@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:283272,100:6929C4&text=Hi%20there,%20I%27m%20Kabir&fontColor=FFFFFF&fontSize=48&fontAlignY=36&desc=Chips%20%C2%B7%20Qubits%20%C2%B7%20Fast%20code&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Hi there, I'm Kabir. VLSI, Latency, Quantum." />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:283272,100:6929C4&text=Hi%20there,%20I%27m%20Kabir&fontColor=FFFFFF&fontSize=48&fontAlignY=36&desc=VLSI%20%C2%B7%20Latency%20%C2%B7%20Quantum&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Hi there, I'm Kabir. VLSI, Latency, Quantum." />
 </p>
 
 <p align="center">
