@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="header.svg" width="100%" alt="Kabir Kashyap. VLSI, Latency, Quantum." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+    <img src="header.svg" width="100%" alt="Kabir Kashyap. VLSI, Latency, Quantum.">
+  </picture>
 </p>
 
 I'm a final-year Electrical Engineering student at IIT Delhi, with a minor in Quantum Technologies. From logic gates to parallel computing, I love learning how modern chips push the limits of speed. Currently down the rabbit hole of Digital VLSI, GPU hardware, and memory hierarchies. I spent the summer of 2026 as a Digital Design Intern at Texas Instruments.
@@ -74,7 +77,7 @@ I'm a final-year Electrical Engineering student at IIT Delhi, with a minor in Qu
 
 ## 📈 Most Used Languages
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wonkyqubit139&layout=compact&langs_count=10&size_weight=0.5&count_weight=0.5&hide=jupyter%20notebook,tex,html,css,javascript,dockerfile,makefile,cmake&theme=tokyonight)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wonkyqubit139&layout=compact&langs_count=10&size_weight=0.5&count_weight=0.5&hide=jupyter%20notebook,tex,html,css,javascript,dockerfile,makefile,cmake&bg_color=00000000&hide_border=true&title_color=B0652B&text_color=667385)
 
 ## 📫 Find Me On
 
@@ -84,5 +87,8 @@ I'm a final-year Electrical Engineering student at IIT Delhi, with a minor in Qu
 Feel free to look through my repositories and reach out about VLSI chip design, quantum computing or C++!
 
 <p align="center">
-  <img src="footer.svg" width="100%" alt="" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="footer-dark.svg">
+    <img src="footer.svg" width="100%" alt="">
+  </picture>
 </p>
