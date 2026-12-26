@@ -10,7 +10,7 @@ I'm a final-year Electrical Engineering student at IIT Delhi, with a minor in Qu
 **Currently exploring**
 
 - Digital VLSI and RTL-to-GDSII chip design
-- Design For Testability and Built-In Self-Test
+- Design For Testability and Design Verification
 - Semiconductor devices and CMOS fabrication
 - Embedded systems and signal processing
 - Quantum communication and quantum key distribution
